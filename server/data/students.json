@@ -1,0 +1,12 @@
+[
+  {
+    "id": "0975e2ee-22e8-467c-a018-20db5bc8f66d",
+    "fullName": "Sai Nikhilesh",
+    "rollNumber": "24NT5A4607",
+    "email": "woonna.nikhilesh@gmail.com",
+    "departmentCode": "CSE-CS",
+    "createdAt": "2026-12-01T02:38:29.679Z",
+    "salt": "de0f31cfcddba943c0868debaa9b9340",
+    "hash": "8752a6c6fb7c2d35eadbdd28d394f0387691db68f25de943a64bb78df896a1e3b158719903bec6f0897c6f58b1e0e544b7cfceee238bb16682b4f0c170e645d6"
+  }
+]
