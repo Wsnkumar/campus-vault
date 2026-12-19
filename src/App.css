@@ -1218,7 +1218,35 @@
 
 /* Student portal additions */
 .student-card { margin-bottom: 10px; }
-.student-register-button { margin-top: 10px; }
+
 .student-dashboard-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 18px 0 24px; }
 .student-login-modal { max-height: min(90vh, 760px); overflow-y: auto; }
 .text-button { background: transparent; border: 0; color: var(--accent, #8b5cf6); text-decoration: underline; cursor: pointer; font: inherit; padding: 0; }
+.profile-edit-card{margin-top:22px;padding:22px;border:1px solid var(--border-color,rgba(255,255,255,.12));border-radius:18px;background:var(--card-bg,rgba(255,255,255,.04));display:flex;flex-direction:column;gap:14px}.profile-edit-card h3{margin:0 0 6px}.profile-edit-card p{margin:0;color:var(--muted-text,#9aa4b2)}.profile-edit-form{display:grid;gap:10px;max-width:480px}.profile-edit-form input{width:100%;padding:11px 12px;border:1px solid var(--border-color,rgba(255,255,255,.15));border-radius:10px;background:var(--input-bg,rgba(255,255,255,.04));color:inherit}.profile-actions{display:flex;gap:10px;flex-wrap:wrap}
+
+.otp-instructions { color: var(--muted, #64748b); line-height: 1.5; margin: 0 0 10px; }
+.student-login-modal .secondary-button.full-width { width: 100%; justify-content: center; margin-top: 8px; }
+
+.regulation-top-select { display: flex; align-items: center; gap: 7px; color: var(--text-muted, #94a3b8); font-size: 11px; white-space: nowrap; }
+.regulation-top-select select { min-width: 78px; border: 1px solid rgba(148,163,184,.28); border-radius: 9px; padding: 7px 9px; background: rgba(15,23,42,.65); color: inherit; font-size: 12px; }
+.regulation-top-select select:disabled { opacity: .7; cursor: not-allowed; }
+
+/* VIET Campus Vault: results and document preview controls */
+.results-section { margin: 34px 0 38px; }
+.results-subtitle { color: #9295ad; font-size: 12px; margin-top: 8px; }
+.results-year-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 13px; margin-top: 18px; }
+.results-year-card { text-align: left; display: flex; flex-direction: column; gap: 12px; padding: 20px; min-height: 130px; border-radius: 15px; border: 1px solid #8b5cf62b; background: linear-gradient(145deg, #17182b, #111321); color: #e6e5f4; cursor: pointer; transition: .2s ease; }
+.results-year-card:hover { transform: translateY(-4px); border-color: #a78bfa88; background: #1b1b32; }
+.results-year-card > span { font-size: 9px; letter-spacing: 1.3px; color: #a78bfa; font-weight: 800; }
+.results-year-card strong { font: 700 20px "Space Grotesk", sans-serif; }
+.results-year-card small { display: flex; align-items: center; gap: 5px; color: #999bb2; font-size: 10px; }
+.results-semester-options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
+.results-semester-options .secondary-button { justify-content: center; }
+.results-modal { max-width: 540px; }
+.results-files { margin-top: 20px; display: grid; gap: 10px; }
+.results-files h3 { color: #e2e2f0; font-size: 13px; margin-bottom: 2px; }
+.results-files .empty-state { padding: 18px; text-align: center; color: #a78bfa; }
+.results-files .empty-state p { color: #d8d8e8; margin: 8px 0; }
+.results-files .empty-state small { color: #9295ad; }
+@media (max-width: 760px) { .results-year-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 420px) { .results-year-grid { grid-template-columns: 1fr 1fr; gap: 8px; } .results-year-card { padding: 14px; min-height: 112px; } .results-year-card strong { font-size: 16px; } }

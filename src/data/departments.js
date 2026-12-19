@@ -1,4 +1,5 @@
 export const departments = [
+  { code: "BSH", name: "Basic Science & Humanities", icon: "BookOpen", color: "#0ea5e9", description: "Mathematics, physics, chemistry & humanities" },
   { code: "CSE", name: "Computer Science & Engineering", icon: "Code2", color: "#8b5cf6", description: "Software, programming & computing" },
   { code: "CSE-CS", name: "Computer Science – Cyber Security", icon: "Shield", color: "#06b6d4", description: "Security, networks & digital forensics" },
   { code: "CSD", name: "Computer Science – Data Science", icon: "Database", color: "#f59e0b", description: "Data analytics & intelligent systems" },
@@ -8,6 +9,7 @@ export const departments = [
   { code: "CIVIL", name: "Civil Engineering", icon: "Building2", color: "#f97316", description: "Structures, construction & infrastructure" },
   { code: "MECH", name: "Mechanical Engineering", icon: "Cog", color: "#64748b", description: "Machines, design & manufacturing" },
   { code: "AUTO", name: "Automobile Engineering", icon: "Car", color: "#6366f1", description: "Automotive systems, engines & vehicle technology" },
+  { code: "MGT", name: "Management", icon: "BriefcaseBusiness", color: "#10b981", description: "Management studies, business & organizational skills" },
 ];
 
 export const years = [

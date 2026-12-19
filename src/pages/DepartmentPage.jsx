@@ -1,8 +1,8 @@
 import { motion } from "framer-motion";
-import { ArrowLeft, ArrowUpRight, BookOpen, GraduationCap, ExternalLink } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, BookOpen, GraduationCap } from "lucide-react";
 import { years } from "../data/departments";
 
-export default function DepartmentPage({ department, onBack, onSelectSemester }) {
+export default function DepartmentPage({ department, onBack, onSelectSemester, regulation = "R23" }) {
   return (
     <motion.div className="inner-page" initial={{ opacity: 0, x: 25 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.3 }}>
       <button className="back-button" onClick={onBack}><ArrowLeft size={17} /> Back to departments</button>
@@ -11,7 +11,7 @@ export default function DepartmentPage({ department, onBack, onSelectSemester })
         <span className="eyebrow">ACADEMIC DEPARTMENT</span>
         <h1>{department.code}</h1>
         <h2>{department.name}</h2>
-        <p>{department.description}. Select your year and semester to explore materials.</p><a className="official-syllabus-link" href={department.syllabusUrl} target="_blank" rel="noreferrer"><ExternalLink size={16}/> Open official syllabus / course structure</a>
+        <p>{department.description}. Select your year and semester to explore {regulation} materials.</p>
       </section>
       <div className="section-heading year-heading"><div><p className="eyebrow">ACADEMIC JOURNEY</p><h2>Choose year & semester</h2></div><div className="department-count">4 Years · 8 Semesters</div></div>
       <div className="year-grid">
