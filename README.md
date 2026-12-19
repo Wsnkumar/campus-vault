@@ -1,16 +1,33 @@
-# React + Vite
+# VIET – Campus Vault
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+## Requirements
+- Node.js 18.18+ (Node 20 LTS recommended)
+- npm
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Install and run
+1. Open this folder in VS Code.
+2. In terminal run `npm install`.
+3. Copy `server/.env.example` to `server/.env` and configure the admin username and password.
+4. Terminal 1: `npm run dev:api`
+5. Terminal 2: `npm run dev`
+6. Open the Vite URL (normally http://localhost:5173).
 
-## React Compiler
+If the page is blank, check the browser Console (F12). This version includes a render-error screen to show React errors instead of a silent blank page.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+## New features
+- VIET – Campus Vault branding.
+- View and Download actions for uploaded documents (PDFs open in a new browser tab when supported).
+- Results block on the dashboard with 1st–4th Year and 1st/2nd Semester selection.
+- BS&H and Management departments are included.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Results website links (no PDF upload)
+
+1. Start the API and Vite frontend in two terminals (`npm run dev:api` and `npm run dev`).
+2. Sign in through Admin Portal.
+3. In **Add Results Website Link**, choose department, year, semester and regulation.
+4. Enter a link title and the official results website URL (must begin with `https://` or `http://`), then select **Save Result Link**.
+5. Students can open the Results section on the Dashboard, choose a year and semester, and select **View** to open the official website in a new tab.
+
+Result links are stored in `server/data/results.json`. Keep this folder on persistent storage when deploying the API.
